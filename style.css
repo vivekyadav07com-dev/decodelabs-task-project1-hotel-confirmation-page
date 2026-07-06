@@ -1,0 +1,328 @@
+/* ===============================================================================================================
+   VARIABLES
+=============================================================================================================== */
+
+:root {
+  /* ## Colors */
+
+  /* ### Neutral */
+  --Neutral900: hsl(33, 15%, 15%);
+  --Neutral800: hsl(33, 22%, 20%);
+  --Neutral700: hsl(32, 20%, 29%);
+  --Neutral600: hsl(33, 17%, 41%);
+  --Neutral400: hsl(36, 22%, 86%);
+  --Neutral200: hsl(30, 24%, 93%);
+  --Neutral100: hsl(35, 60%, 96%);
+  --Neutral50: hsl(40, 60%, 98%);
+  --Neutral0: hsl(0, 0%, 100%);
+
+  /* ### Sun */
+
+  --Sun500: hsl(42, 83%, 58%);
+  --Sun300: hsl(44, 84%, 75%);
+  --Sun200: hsl(45, 100%, 74%);
+  --Sun50: hsl(41, 100%, 93%);
+
+  /* ### Terracotta */
+
+  --Terracotta700: hsl(15, 69%, 37%);
+  --Terracotta600: hsl(15, 74%, 41%);
+  --Terracotta500: hsl(18, 62%, 47%);
+  --Terracotta400: hsl(22, 72%, 56%);
+
+  /* ### Blue */
+
+  --Blue500: hsl(230, 49%, 56%);
+
+  /* ### Rose */
+
+  --Rose500: hsl(340, 48%, 52%);
+
+  /* ##border-radius */
+  --border-radius-big: 15px;
+  --border-radius-small: 8px;
+
+}
+
+/* ===============================================================================================================
+   RESETS
+=============================================================================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+
+img {
+  max-width: 100%;
+  display: block;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* ===============================================================================================================
+   LAYOUT
+=============================================================================================================== */
+body {
+  background-color: var(--Neutral100);
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0.5rem;
+}
+
+main{
+    display:flex;
+    flex-direction:column;
+    gap:4rem;
+     padding:2rem 1rem;
+}
+
+nav {
+  grid-area: nav;
+  display: flex;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.hero_content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.hero_cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items:stretch;
+  gap: 2rem;
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+
+}
+.card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 15px 25px rgba(0,0,0,.15);
+}
+
+/* ===============================================================================================================
+   HERO SECTION
+=============================================================================================================== */
+
+.hero_btn {
+  align-self: center;
+  display: flex;
+  gap: 1rem;
+}
+
+.hero_btn button {
+  padding: 0.5em 1.5rem;
+  border: 1px solid var(--Neutral700);
+  border-radius: var(--border-radius-big);
+  background-color: var(--Neutral0);
+
+   transition:
+        background-color .25s ease,
+        color .25s ease,
+       transform .25s ease;    
+}
+.hero_btn button:hover {
+  background-color: var(--Neutral900);
+  color: var(--Neutral0);
+  transform:translateY(-2px);
+}
+.hero_cards .card {
+  width: 100%;
+  max-width: 395px;
+  padding: 1em;
+  border: 1px solid var(--Neutral700);
+}
+
+.card_heading{
+    display: flex;
+    justify-content: space-between;
+    
+}
+/* ===============================================================================================================
+    RECEIPT CARD 
+=============================================================================================================== */
+.receipt_card{
+    background-color: var(--Neutral0);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  border-radius: var(--border-radius-big);
+
+}
+.receipt_card .card_heading {
+  display: flex;
+  justify-content: space-between;
+}
+
+.stay_dates {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.stay_dates .date {
+  padding: 1em;
+  /* border: 1px solid var(--Neutral700); */
+}
+
+.bills div,
+.total div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.dotted{
+  border: none;
+  border-top: 2px dotted #000000;
+  opacity: 0.4;
+}
+
+/* ===============================================================================================================
+   WELCOME CARD
+=============================================================================================================== */
+
+.welcome_card {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 2rem;
+
+  background-image: linear-gradient(to bottom left, var(--Terracotta400) , var(--Terracotta700));
+  box-shadow: var(--Terracotta700) 0px 5px 15px;
+  border-radius: var(--border-radius-big);
+
+}
+
+.room{
+    margin-top: auto;
+}
+
+/* ===============================================================================================================
+   INFORMATIO CARD
+=============================================================================================================== */
+
+.info_cards {
+    padding: 1rem;
+    gap: 2rem;
+
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    flex-wrap: wrap;
+    gap: 2rem;
+    
+}
+
+.info_cards .card{
+    
+    background-color: var(--Neutral0);
+    padding: 1rem;
+    max-width: 350px;
+    width: 100%;
+    /* border: 2px solid black; */
+    border-radius: var(--border-radius-small);
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+
+}
+
+.card_logo{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 0.5rem;
+}
+.card_label{
+    font-size: 2rem;
+
+}
+ .card_logo span{
+    margin-left: auto;
+    font-size: 2rem;
+}
+.card_content p{
+    opacity: 0.6;
+}
+
+
+
+
+.card_logo img{
+    border-radius: var(--border-radius-small);
+width: 50px;
+}
+
+
+
+
+
+
+/* ===============================================================================================================
+   ARRIVAL CARD
+=============================================================================================================== */
+ .arrival_card .card_logo{
+    color: var(--Terracotta700);
+}
+
+.arrival_card img{
+    background-color: var(--Terracotta700);
+
+}
+
+/* ===============================================================================================================
+   WIFI CARD
+=============================================================================================================== */
+
+.wifi_card .card_logo{
+    color: var(--Blue500);
+}
+
+.wifi_card img{  
+      background-color: var(--Blue500);
+}
+
+.wifi-info{
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--Neutral200);
+  margin-block: 4px;
+  padding: 5px;
+  border-radius: var(--border-radius-small);
+}
+.left{
+  margin-right:auto ;
+}
+.wifi_card button{
+  background-color: var(--Neutral200);
+  border-radius: var(--border-radius-small);
+  border: 0.2px solid black;
+  font-size: 0.5rem;
+  opacity: 0.5;
+  margin-inline: 0.5em;
+}
+
+
+
+/* ===============================================================================================================
+   BREAKFAST CARD
+=============================================================================================================== */
+
+.breakfast_card .card_logo{
+   color: var(--Rose500);
+}
+
+.breakfast_card img{
+        background-color: var(--Rose500);
+
+}
