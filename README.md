@@ -98,4 +98,4 @@ This project is based on a design challenge from **Frontend Mentor**, a platform
 **Vivek Yadav**
 
 - GitHub: https://github.com/vivekyadav07com-dev
-git add .
+
